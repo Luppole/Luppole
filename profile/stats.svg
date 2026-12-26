@@ -1,8 +1,8 @@
 
       <svg
         width="376.1999988555908"
-        height="120"
-        viewBox="0 0 376.1999988555908 120"
+        height="165"
+        viewBox="0 0 376.1999988555908 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -99,7 +99,7 @@
         }
       }
     
-          
+          * { animation-duration: 0s !important; animation-delay: 0s !important; }
         </style>
 
         
@@ -160,7 +160,7 @@
         data-testid="stars"
       >30</text>
     </g>
-  </g><g transform="translate(0, 25)">
+  </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
