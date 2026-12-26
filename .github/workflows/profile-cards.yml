@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs,prs&hide_rank=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs,prs,issues&hide_rank=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           fail_on_error: true
 
@@ -38,18 +38,9 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          # 2dChessProject is excluded because it contains Unity's own package
-          # source, which made C# look like 75% of all code.
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=2dChessProject&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
           fail_on_error: true
-
-      - name: Streak card
-        if: ${{ !cancelled() }}
-        uses: DenverCoder1/github-readme-streak-stats@v1
-        with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true
-          path: profile/streak.svg
 
       - name: Contribution snake
         if: ${{ !cancelled() }}

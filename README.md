@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Itamar 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; software developer from Israel</b><br />
-  Ideas turned into real solutions.
+  I build backend systems and developer tools in Python and TypeScript,<br />
+  with a focus on Linux, networking and web security.
 </p>
 
 <p align="center">
@@ -15,24 +15,14 @@
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
 | [**Free Model Router**](https://github.com/luppole/Autopilot) | Local server that speaks the OpenAI and Anthropic APIs, sends each request to a free OpenRouter model, and falls back to the next one when a model fails | Python |
+| [**Drift**](https://github.com/luppole/drift-game) | Daily browser puzzle where every stone slides at once. [▶ Play it](https://luppole.github.io/drift-game/) | TypeScript, React |
 | [**Bash**](https://github.com/luppole/Bash) | A Unix shell written from scratch, with command history, file commands and basic piping | C |
-| [**Minesweeper**](https://github.com/luppole/MinesweeperHandasatTochnaPublic) | Android game with difficulty levels, leaderboards, player stats and an item shop | Java, Firebase |
+| [**Minesweeper**](https://github.com/luppole/MinesweeperHandasatTochnaPublic) | Android game with difficulty levels, leaderboards, achievements and an item shop | Java, Firebase |
 | [**AnonymousProxy**](https://github.com/luppole/AnonymousProxy) | Local HTTP/HTTPS proxy that strips or replaces identifying request headers | Python |
-| [**Drift**](https://github.com/luppole/drift-game) | Daily puzzle where every stone slides at once | TypeScript, React |
 
 ## 🛠️ Tech stack
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cs,c,bash,html,css" alt="Python, TypeScript, JavaScript, Java, C#, C, Bash, HTML, CSS" />
-
-**Frameworks and databases**
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,react,firebase,postgres,mysql" alt=".NET, Node.js, React, Firebase, PostgreSQL, MySQL" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,androidstudio" alt="Git, GitHub, GitLab, VS Code, Android Studio" />
+<img src="https://skillicons.dev/icons?i=python,ts,java,c,bash,linux,nodejs,react,postgres,git" alt="Python, TypeScript, Java, C, Bash, Linux, Node.js, React, PostgreSQL, Git" />
 
 ## 📈 GitHub stats
 
@@ -41,10 +31,6 @@
 <p align="center">
   <img src="./profile/stats.svg" height="125" alt="GitHub stats" />
   <img src="./profile/top-langs.svg" height="125" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
