@@ -16,7 +16,7 @@
 | :-- | :-- | :-- |
 | [**Free Model Router**](https://github.com/luppole/Autopilot) | Local server that speaks the OpenAI and Anthropic APIs, sends each request to a free OpenRouter model, and falls back to the next one when a model fails | Python |
 | [**Drift**](https://github.com/luppole/drift-game) | Daily browser puzzle where every stone slides at once. [▶ Play it](https://luppole.github.io/drift-game/) | TypeScript, React |
-| [**Bash**](https://github.com/luppole/Bash) | A Unix shell written from scratch, with command history, file commands and basic piping | C |
+| [**Bash**](https://github.com/luppole/Bash) | A Unix shell written from scratch, with built-in commands, pipes, quoting and history | C |
 | [**Minesweeper**](https://github.com/luppole/MinesweeperHandasatTochnaPublic) | Android game with difficulty levels, leaderboards, achievements and an item shop | Java, Firebase |
 | [**AnonymousProxy**](https://github.com/luppole/AnonymousProxy) | Local HTTP/HTTPS proxy that strips or replaces identifying request headers | Python |
 
