@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs,prs,issues&hide_rank=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs,prs,issues&hide_rank=true&line_height=40&theme=tokyonight&hide_border=true&disable_animations=true
           path: profile/stats.svg
           fail_on_error: true
 
@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=2dChessProject&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=2dChessProject&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true&disable_animations=true
           path: profile/top-langs.svg
           fail_on_error: true
 
