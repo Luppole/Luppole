@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=2dChessProject&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
           fail_on_error: true
 
