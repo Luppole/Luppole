@@ -1,0 +1,73 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every day at 03:17 UTC
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-cards.yml"
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    # Each card runs even if an earlier one failed. A failed card is not
+    # overwritten, so the README keeps showing its last good version.
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs,prs&hide_rank=true&theme=tokyonight&hide_border=true
+          path: profile/stats.svg
+          fail_on_error: true
+
+      - name: Top languages card
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          # 2dChessProject is excluded because it contains Unity's own package
+          # source, which made C# look like 75% of all code.
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=2dChessProject&hide=html,css,tex,shaderlab,hlsl&theme=tokyonight&hide_border=true
+          path: profile/top-langs.svg
+          fail_on_error: true
+
+      - name: Streak card
+        if: ${{ !cancelled() }}
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true
+          path: profile/streak.svg
+
+      - name: Contribution snake
+        if: ${{ !cancelled() }}
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg
+            profile/snake-dark.svg?palette=github-dark
+
+      - name: Commit cards
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p profile
+          git add profile
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile cards"
+          git pull --rebase
+          git push
