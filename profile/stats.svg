@@ -1,15 +1,15 @@
 
       <svg
         width="376.1999988555908"
-        height="145"
-        viewBox="0 0 376.1999988555908 145"
+        height="120"
+        viewBox="0 0 376.1999988555908 120"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
         <title id="titleId">Itamar Peretz Cohen&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 30, Total Commits  : 454, Total Issues: 2</desc>
+        <desc id="descId">Total Stars Earned: 30, Total Commits  : 454</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -174,21 +174,6 @@
         y="12.5"
         data-testid="commits"
       >454</text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
-      
-    <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
-      <path fill-rule="evenodd" d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"/>
-    </svg>
-  
-      <text class="stat  bold" x="25" y="12.5">Total Issues:</text>
-      <text
-        class="stat  bold"
-        x="174.01"
-        y="12.5"
-        data-testid="issues"
-      >2</text>
     </g>
   </g>
     </svg>
