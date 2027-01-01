@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itamar-p-52a5b1256/"><img src="https://img.shields.io/badge/LinkedIn-Itamar-0A66C2?style=for-the-badge" alt="LinkedIn: Itamar" /></a>
-  <a href="https://itamarpc.dev"><img src="https://img.shields.io/badge/Website-itamarpc.dev-0B7285?style=for-the-badge" alt="Website: itamarpc.dev" /></a>
   <img src="https://img.shields.io/badge/Discord-luppole-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: luppole" />
 </p>
 
