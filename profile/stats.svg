@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Itamar Peretz Cohen&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 30, Total Commits  : 1146, Total PRs: 140</desc>
+        <title id="titleId">Itamar Peretz Cohen&#39;s GitHub Stats, Rank: B+</title>
+        <desc id="descId">Total Stars Earned: 30, Total Commits  : 1423, Total PRs: 198</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 129.8925932002452;
+        stroke-dashoffset: 121.6014850440326;
       }
     }
   
@@ -173,7 +173,7 @@
         x="174.01"
         y="12.5"
         data-testid="commits"
-      >1.1k</text>
+      >1.4k</text>
     </g>
   </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >140</text>
+      >198</text>
     </g>
   </g>
     </svg>
