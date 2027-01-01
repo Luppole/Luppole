@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Itamar 👋</h1>
 
 <p align="center">
-  I build backend systems and developer tools in Python and TypeScript,<br />
+  I build backend and systems software in Go, Rust, Python and TypeScript,<br />
   with a focus on Linux, networking and web security.
 </p>
 
@@ -16,24 +16,30 @@
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Luppole/Loquat"><img src="projects/loquat.webp" alt="Loquat" /></a>
-      <br /><a href="https://github.com/Luppole/Loquat"><b>Loquat</b></a>
-      <br />A programming language with its own compiler, virtual machine and playground
+      <br /><a href="https://github.com/Luppole/Loquat"><b>Loquat</b></a> · <a href="https://luppole.github.io/Loquat/">Open it</a>
+      <br />A programming language for heavy calculations. Typed functions become machine code, close to the speed of C
       <br /><sub>Rust</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Luppole/Capsule"><img src="projects/capsule.webp" alt="Capsule" /></a>
       <br /><a href="https://github.com/Luppole/Capsule"><b>Capsule</b></a>
-      <br />A container runtime from scratch: pulls images, isolates, limits and builds
+      <br />A container runtime from scratch: pulls images from Docker Hub, isolates, limits and builds
       <br /><sub>Go</sub>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Luppole/MiniRedis"><img src="projects/miniredis.webp" alt="MiniRedis" /></a>
+      <br /><a href="https://github.com/Luppole/MiniRedis"><b>MiniRedis</b></a>
+      <br />An in-memory database that speaks the Redis protocol, checked against a real Redis server
+      <br /><sub>Go</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Luppole/BrowserTracer"><img src="projects/browsertracer.webp" alt="BrowserTracer" /></a>
       <br /><a href="https://github.com/Luppole/BrowserTracer"><b>BrowserTracer</b></a>
       <br />A path tracer that follows light live in the browser
       <br /><sub>TypeScript, WebGPU</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/Luppole/skyhelp"><img src="projects/skyhelper.webp" alt="SkyHelper" /></a>
       <br /><a href="https://github.com/Luppole/skyhelp"><b>SkyHelper</b></a> · <a href="https://skyhelp.vercel.app">Open it</a>
@@ -41,36 +47,10 @@
       <br /><sub>React, FastAPI</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Luppole/isgo-frontend"><img src="projects/isgo.webp" alt="ISGO" /></a>
-      <br /><a href="https://github.com/Luppole/isgo-frontend"><b>ISGO</b></a> · <a href="https://isgo-frontend.vercel.app">Open it</a>
-      <br />Study groups with a chat and a whiteboard that everybody draws on
-      <br /><sub>React, Node.js</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Luppole/drift-game"><img src="projects/drift.webp" alt="Drift" /></a>
-      <br /><a href="https://github.com/Luppole/drift-game"><b>Drift</b></a> · <a href="https://luppole.github.io/drift-game/">Open it</a>
-      <br />A daily puzzle where every stone slides at once
-      <br /><sub>TypeScript, React</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://github.com/Luppole/Bash"><img src="projects/bash.webp" alt="Bash" /></a>
       <br /><a href="https://github.com/Luppole/Bash"><b>Bash</b></a>
-      <br />A Unix shell with pipes, redirection, variables and its own commands
+      <br />A Unix shell with scripts, job control, history search and tab completion
       <br /><sub>C</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Luppole/Autopilot"><img src="projects/router.webp" alt="Free Model Router" /></a>
-      <br /><a href="https://github.com/Luppole/Autopilot"><b>Free Model Router</b></a>
-      <br />A local AI server that always finds a free model that works
-      <br /><sub>Python, FastAPI</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Luppole/MinesweeperHandasatTochnaPublic"><img src="projects/minesweeper.webp" alt="Minesweeper" /></a>
-      <br /><a href="https://github.com/Luppole/MinesweeperHandasatTochnaPublic"><b>Minesweeper</b></a>
-      <br />An Android game whose boards never need a guess
-      <br /><sub>Java, Android</sub>
     </td>
   </tr>
 </table>
@@ -80,7 +60,10 @@
 
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
-| [**MiniRedis**](https://github.com/Luppole/MiniRedis) | An in-memory database that speaks the Redis protocol, with no dependencies | Go |
+| [**ISGO**](https://github.com/Luppole/isgo-frontend) | Study groups with a chat and a whiteboard that everybody draws on. <a href="https://isgo-frontend.vercel.app">Open it</a> | React, Node.js |
+| [**Drift**](https://github.com/Luppole/drift-game) | A daily puzzle where every stone slides at once. <a href="https://luppole.github.io/drift-game/">Open it</a> | TypeScript, React |
+| [**Free Model Router**](https://github.com/Luppole/Autopilot) | A local AI server that always finds a free model that works | Python, FastAPI |
+| [**Minesweeper**](https://github.com/Luppole/MinesweeperHandasatTochnaPublic) | An Android game whose boards never need a guess | Java, Android |
 | [**Fashion classifier**](https://github.com/Luppole/FashionClassificationAPI) | Says what piece of clothing is on a photo, on a page or through an API | Python |
 | [**AnonymousProxy**](https://github.com/Luppole/AnonymousProxy) | A local proxy that takes out the headers that identify you, with Tor if you want | Python |
 | [**The Holy Bot**](https://github.com/Luppole/TzadikimBOT) | A Discord bot for a CTF team: decodes, cracks small ciphers, lists contests | Python |
@@ -98,7 +81,7 @@
 
 ## 🛠️ Tech stack
 
-<img src="https://skillicons.dev/icons?i=python,ts,java,cs,c,bash,linux,nodejs,react,postgres,git" alt="Python, TypeScript, Java, C#, C, Bash, Linux, Node.js, React, PostgreSQL, Git" />
+<img src="https://skillicons.dev/icons?i=go,rust,python,ts,java,cs,c,bash,linux,nodejs,react,postgres,git" alt="Go, Rust, Python, TypeScript, Java, C#, C, Bash, Linux, Node.js, React, PostgreSQL, Git" />
 
 ## 📈 GitHub stats
 
@@ -107,11 +90,4 @@
 <p align="center">
   <img src="./profile/stats.svg" height="125" alt="GitHub stats" />
   <img src="./profile/top-langs.svg" height="125" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-    <img src="./profile/snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
 </p>
