@@ -42,15 +42,6 @@ jobs:
           path: profile/top-langs.svg
           fail_on_error: true
 
-      - name: Contribution snake
-        if: ${{ !cancelled() }}
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg
-            profile/snake-dark.svg?palette=github-dark
-
       - name: Commit cards
         if: ${{ !cancelled() }}
         run: |
